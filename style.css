@@ -1,0 +1,23 @@
+/* Reset default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Set dark background for the entire page */
+body {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Style the game canvas */
+#gameCanvas {
+    border: 2px solid white;
+    background-color: #000;
+    display: block;
+}
